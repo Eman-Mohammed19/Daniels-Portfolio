@@ -1,0 +1,24 @@
+@media  (min-width:992px){
+    .parag{
+    width: 500px;
+}
+    .navbar-nav .nav-link.active{
+    position: relative;
+    transition: 0.5s;
+}
+.navbar-nav .nav-link.active::after{
+    content: '';
+    position: absolute;
+    width: 85%;
+    height: 2px;
+    top: 100%;
+    left: 5%;
+    background-color: var(--main-color);
+}
+#about h2{
+    padding-top: 0rem;
+}
+.contact .input1{
+    margin-bottom: 0rem;
+}
+}
